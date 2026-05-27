@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/startFragment">
+
+    <!-- 1. The Welcome Screen (Start) -->
+    <fragment
+        android:id="@+id/startFragment"
+        android:name="com.example.upc_proto.StartFragment"
+        android:label="Start Screen"
+        tools:layout="@layout/fragment_start">
+        
+        <!-- Action to move from Start -> Scanner -->
+        <action
+            android:id="@+id/action_startFragment_to_scannerFragment"
+            app:destination="@id/scannerFragment" />
+
+        <!-- Action to move from Start -> Allergen Settings -->
+        <action
+            android:id="@+id/action_startFragment_to_allergenFragment"
+            app:destination="@id/allergenFragment" />
+    </fragment>
+
+    <!-- 2. The Scanner Screen -->
+    <fragment
+        android:id="@+id/scannerFragment"
+        android:name="com.example.upc_proto.ScannerFragment"
+        android:label="Scanner"
+        tools:layout="@layout/fragment_scanner" />
+
+    <!-- 3. Allergen Settings Screen -->
+    <fragment
+        android:id="@+id/allergenFragment"
+        android:name="com.example.upc_proto.AllergenFragment"
+        android:label="My Allergens"
+        tools:layout="@layout/fragment_allergen_settings" />
+
+</navigation>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Scan N\' Bite</string>
+    
+    <!-- Start Screen -->
+    <string name="app_subtitle">Check nutrition and allergens instantly by scanning any product barcode.</string>
+    <string name="start_scanning">Start Scanning</string>
+    <string name="set_allergens">Set My Allergens</string>
+    
+    <!-- Scanner Screen -->
+    <string name="status_ready">Ready to Scan</string>
+    <string name="status_fetching">Barcode Scanned! Fetching info…</string>
+    <string name="product_waiting">Waiting for scan…</string>
+    <string name="barcode_placeholder">UPC will appear here</string>
+    <string name="rescan">Rescan</string>
+    <string name="product_not_found">Product Not Found</string>
+    <string name="camera_permission_required">Camera permission is required</string>
+    <string name="allergen_detected">⚠️ ALLERGEN DETECTED</string>
+    <string name="contains_format">Contains: %1$s</string>
+    <string name="contains_placeholder">Contains: NUTS</string>
+
+    <!-- Allergen Settings Screen -->
+    <string name="my_allergens_title">My Allergens</string>
+    <string name="spelling_warning">⚠️ Warning: Please check your spelling carefully. If an allergen is misspelled, the app won\'t be able to detect it!</string>
+    <string name="instruction_text">Please separate each ingredient with a comma.</string>
+    <string name="allergen_hint">e.g. peanuts, dairy, gluten</string>
+    <string name="save_preferences">Save Preferences</string>
+    <string name="preferences_saved">Preferences Saved!</string>
+</resources>
